@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T13:30:49.616Z",
+  "generatedAt": "2026-12-09T01:13:00.265Z",
   "packages": [
     {
-      "version": "0.1.13",
+      "version": "0.1.14",
       "platform": "darwin",
       "arch": "arm64",
       "dshVersion": "0.2.2-rc.5",
-      "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.13/dsh-wx-agent__darwin-arm64__dsh-0.2.2-rc.5__0.1.13.tgz",
-      "sha256": "5dba8004ee8bd1c55ff4ff3dc81c058b761d01a1b4aa17e9b479e6db4793e3f5",
-      "size": 199392,
-      "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.13"
+      "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.14/dsh-wx-agent__darwin-arm64__dsh-0.2.2-rc.5__0.1.14.tgz",
+      "sha256": "c216f1fedc8d69c382dd4a4c157ab6ed86552304aeb864b5daa32d0884cdc2d7",
+      "size": 200385,
+      "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.14"
     },
     {
-      "version": "0.1.13-dsh.0.2.3-alpha.2.1",
+      "version": "0.1.14-dsh.0.2.3-alpha.2.1",
       "platform": "win32",
       "arch": "x64",
       "dshVersion": "0.2.3-alpha.2",
-      "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.13/dsh-wx-agent__win32-x64__dsh-0.2.3-alpha.2__0.1.13-dsh.0.2.3-alpha.2.1.tgz",
-      "sha256": "7d0293def3cea5a055d6651bdac93f7e4de8931e4067257807ed393255ddfc25",
-      "size": 4463580,
-      "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.13"
+      "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.14/dsh-wx-agent__win32-x64__dsh-0.2.3-alpha.2__0.1.14-dsh.0.2.3-alpha.2.1.tgz",
+      "sha256": "60870fbf44494674b420a4b5f7a47f933c4fade80955b748859c1b01ddf81c6b",
+      "size": 4464547,
+      "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.14"
     }
   ]
 }
