@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T02:41:26.018Z",
+  "core": {
+    "version": "0.1.22",
+    "minShellVersion": "0.1.22",
+    "commit": "e30a7ec",
+    "notes": "新增微笺独立桌面客户端（macOS Apple 芯片），内置 Node.js 24、SQLCipher 和本地读取组件，支持 CLI 或 MCP 接入、核心热更新与启动失败回退。首次安装或使用旧底座请下载本版 DMG。补齐桌面端和 DSH 插件的运行依赖，修复软链接路径下的启动问题。本次更新 macOS ARM64 插件，Windows x64 插件保留原版本。",
+    "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.22",
+    "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.22/wx-agent-core-0.1.22.tgz",
+    "size": 726585,
+    "sha256": "53af87ecf12183be2803c6a411c49208c12adbd6219921a2621e8d7a922cb032"
+  },
+  "shell": {
+    "version": "0.1.22",
+    "notes": "新增微笺独立桌面客户端（macOS Apple 芯片），内置 Node.js 24、SQLCipher 和本地读取组件，支持 CLI 或 MCP 接入、核心热更新与启动失败回退。首次安装或使用旧底座请下载本版 DMG。补齐桌面端和 DSH 插件的运行依赖，修复软链接路径下的启动问题。本次更新 macOS ARM64 插件，Windows x64 插件保留原版本。",
+    "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.22",
+    "platforms": {
+      "darwin-arm64": {
+        "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.22/wx-agent_0.1.22_aarch64.dmg",
+        "size": 64055772,
+        "sha256": "41978ddc410110999504c651d8340e2646572c5a6963d278c431c5f27b54f60e"
+      }
+    }
+  }
+}
