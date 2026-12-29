@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T02:41:25.798Z",
+  "generatedAt": "2026-12-29T03:39:36.528Z",
   "packages": [
     {
       "version": "0.1.22",
@@ -22,13 +22,13 @@
       "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.16"
     },
     {
-      "version": "0.1.21",
+      "version": "0.1.22",
       "platform": "win32",
       "arch": "x64",
-      "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.21/dsh-wx-agent__win32-x64__0.1.21.tgz",
-      "sha256": "ed4314541588630d8fa5bf41fe231752ac960f8201100b94b3b8e9eec702a72f",
-      "size": 22348217,
-      "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.21"
+      "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.22/dsh-wx-agent__win32-x64__0.1.22.tgz",
+      "sha256": "e676e94ac23ccdb61982bf144614b4dcc4ac45df8a448a7b0f54ffb8203efed0",
+      "size": 553399,
+      "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.22"
     },
     {
       "version": "0.1.16-dsh.0.2.3-alpha.2.1",
