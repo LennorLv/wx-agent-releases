@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T04:24:21.254Z",
+  "generatedAt": "2026-12-30T08:04:37.792Z",
   "core": {
-    "version": "0.1.24",
+    "version": "0.1.25",
     "minShellVersion": "0.1.22",
-    "commit": "85cda17",
-    "notes": "微笺 v0.1.24 独立桌面客户端（macOS Apple 芯片公证版 / Windows x64）及 DSH 双平台插件正式发布：自动跳过异常 CLI shim，修复 macOS launch.command 命令引号转义问题，新增 macOS DevToolsSecurity 一键授权引导。macOS 安装包已通过 Developer ID 签名与 Apple 公证；Windows 安装器未签名，系统可能提示未知发布者。",
-    "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.24",
-    "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.24/wx-agent-core-0.1.24.tgz",
-    "size": 739518,
-    "sha256": "af9b58598fe29fc6fda10638cf54499226408f1a4d4232aeea13b6bb44b3b263"
+    "commit": "7ab32e2",
+    "notes": "微笺 v0.1.25 独立桌面客户端（macOS Apple 芯片公证版 / Windows x64）及 DSH 双平台插件正式发布：新增通用本机 Agent CLI 发现机制，支持登录 Shell PATH、macOS Spotlight 应用包检索与 SemVer 版本择优排序。macOS 安装包已通过 Developer ID 签名与 Apple 公证；Windows 安装器未签名，系统可能提示未知发布者。",
+    "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.25",
+    "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.25/wx-agent-core-0.1.25.tgz",
+    "size": 742446,
+    "sha256": "b134ef4d04c69ec5eeb17dfb062f9df9b57eee22a851d61640c0600e77605b57"
   },
   "shell": {
-    "version": "0.1.24",
-    "notes": "微笺 v0.1.24 独立桌面客户端（macOS Apple 芯片公证版 / Windows x64）及 DSH 双平台插件正式发布：自动跳过异常 CLI shim，修复 macOS launch.command 命令引号转义问题，新增 macOS DevToolsSecurity 一键授权引导。macOS 安装包已通过 Developer ID 签名与 Apple 公证；Windows 安装器未签名，系统可能提示未知发布者。",
-    "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.24",
+    "version": "0.1.25",
+    "notes": "微笺 v0.1.25 独立桌面客户端（macOS Apple 芯片公证版 / Windows x64）及 DSH 双平台插件正式发布：新增通用本机 Agent CLI 发现机制，支持登录 Shell PATH、macOS Spotlight 应用包检索与 SemVer 版本择优排序。macOS 安装包已通过 Developer ID 签名与 Apple 公证；Windows 安装器未签名，系统可能提示未知发布者。",
+    "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.25",
     "platforms": {
       "darwin-arm64": {
-        "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.24/wx-agent_0.1.24_aarch64.dmg",
-        "size": 64940124,
-        "sha256": "3af4ef02fb9b3de9868b5a35b3ed78b100ebcaf760ddb8b25cd82a1972dc914b"
+        "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.25/wx-agent_0.1.25_aarch64.dmg",
+        "size": 64942222,
+        "sha256": "68c1480202ee54bc290294277df15c604297fa4fffbffe2c857755b5f4e95d3d"
       },
       "win32-x64": {
-        "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.24/wx-agent_0.1.24_x64-setup.exe",
-        "size": 27791016,
-        "sha256": "5d1c730f67df06d3d12739f9bd04ec34bd80fa7029535ae21800acea07c2e414"
+        "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.25/wx-agent_0.1.25_x64-setup.exe",
+        "size": 27799980,
+        "sha256": "931d66da1fecfaa32cd0b87378988e90e30abbbdba5847fb492644e62e84ba43"
       }
     }
   }
