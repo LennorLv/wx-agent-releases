@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T08:04:37.792Z",
+  "generatedAt": "2026-12-31T03:17:09.858Z",
   "core": {
-    "version": "0.1.25",
-    "minShellVersion": "0.1.22",
-    "commit": "7ab32e2",
-    "notes": "微笺 v0.1.25 独立桌面客户端（macOS Apple 芯片公证版 / Windows x64）及 DSH 双平台插件正式发布：新增通用本机 Agent CLI 发现机制，支持登录 Shell PATH、macOS Spotlight 应用包检索与 SemVer 版本择优排序。macOS 安装包已通过 Developer ID 签名与 Apple 公证；Windows 安装器未签名，系统可能提示未知发布者。",
-    "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.25",
-    "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.25/wx-agent-core-0.1.25.tgz",
-    "size": 742446,
-    "sha256": "b134ef4d04c69ec5eeb17dfb062f9df9b57eee22a851d61640c0600e77605b57"
+    "version": "0.1.26",
+    "minShellVersion": "0.1.26",
+    "commit": "5dda41d",
+    "notes": "微笺 v0.1.26 独立桌面客户端整包（macOS Apple 芯片公证版 / Windows x64）及 DSH 双平台插件正式发布：macOS 安装包内置并签名 libzstd.dylib，支持系统 Python 3.9 通过 ctypes 解压微信 zstd 压缩消息；修复 DSH 0.4 客户端插件激活问题（移除未声明的 hostMode/standaloneAgentsPanel 读取）。本次包含原生壳与动态库更新，请升级整包。macOS 版已通过 Developer ID 签名与 Apple 公证；Windows 安装器未签名，系统可能提示未知发布者。",
+    "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.26",
+    "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.26/wx-agent-core-0.1.26.tgz",
+    "size": 742911,
+    "sha256": "0458f014d003127bb972ec5b374c34d0c6868e39bfbbbb30f4eb81e4a60abefd"
   },
   "shell": {
-    "version": "0.1.25",
-    "notes": "微笺 v0.1.25 独立桌面客户端（macOS Apple 芯片公证版 / Windows x64）及 DSH 双平台插件正式发布：新增通用本机 Agent CLI 发现机制，支持登录 Shell PATH、macOS Spotlight 应用包检索与 SemVer 版本择优排序。macOS 安装包已通过 Developer ID 签名与 Apple 公证；Windows 安装器未签名，系统可能提示未知发布者。",
-    "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.25",
+    "version": "0.1.26",
+    "notes": "微笺 v0.1.26 独立桌面客户端整包（macOS Apple 芯片公证版 / Windows x64）及 DSH 双平台插件正式发布：macOS 安装包内置并签名 libzstd.dylib，支持系统 Python 3.9 通过 ctypes 解压微信 zstd 压缩消息；修复 DSH 0.4 客户端插件激活问题（移除未声明的 hostMode/standaloneAgentsPanel 读取）。本次包含原生壳与动态库更新，请升级整包。macOS 版已通过 Developer ID 签名与 Apple 公证；Windows 安装器未签名，系统可能提示未知发布者。",
+    "notesUrl": "https://github.com/LennorLv/wx-agent-releases/releases/tag/v0.1.26",
     "platforms": {
       "darwin-arm64": {
-        "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.25/wx-agent_0.1.25_aarch64.dmg",
-        "size": 64942222,
-        "sha256": "68c1480202ee54bc290294277df15c604297fa4fffbffe2c857755b5f4e95d3d"
+        "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.26/wx-agent_0.1.26_aarch64.dmg",
+        "size": 65291741,
+        "sha256": "fe66d4bb86ccbfda78c9a05cd7718bb755ca8add5cff0b924628254ae5fffad5"
       },
       "win32-x64": {
-        "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.25/wx-agent_0.1.25_x64-setup.exe",
-        "size": 27799980,
-        "sha256": "931d66da1fecfaa32cd0b87378988e90e30abbbdba5847fb492644e62e84ba43"
+        "url": "https://github.com/LennorLv/wx-agent-releases/releases/download/v0.1.26/wx-agent_0.1.26_x64-setup.exe",
+        "size": 27790738,
+        "sha256": "c595a2915795553abb2d9eeb26f3e56bc9b95c451215ac5cff8bbb9f763202dc"
       }
     }
   }
